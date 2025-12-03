@@ -1,0 +1,9 @@
+export declare class CreateProductDto {
+    sku: string;
+    name: string;
+    description?: string;
+    price: number;
+    costPrice: number;
+    stock: number;
+    categoryId?: string;
+}
